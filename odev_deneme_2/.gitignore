@@ -1,0 +1,24 @@
+# Visual Studio temporary files
+*.user
+*.suo
+*.userosscache
+*.VC.db
+*.VC.VC.opendb
+
+# Build folders
+Debug/
+Release/
+*.obj
+*.exe
+*.log
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Others
+*.pdb
+bin/
+obj/
